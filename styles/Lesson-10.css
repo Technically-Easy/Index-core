@@ -1,0 +1,232 @@
+.card-one {
+  width: 175px;
+  height: auto;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.30);
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-right: 8px;
+  display: inline-block;
+  overflow: hidden;
+  padding-bottom: 12px;
+}
+
+.card-image-one {
+  width: 175px;
+  height: 175px;
+  object-fit: cover;
+  object-position: center;
+  margin-bottom: 0;
+}
+
+.creator-name-one {
+  font-family: Arial;
+  font-weight: bold;
+  margin-left: 5px;
+  margin-bottom: 4px;
+  margin-top: 0;
+}
+
+.natural-connections-one {
+  font-family: Arial;
+  font-size: 15px;
+  color: grey;
+  margin-left: 2px;
+  margin-bottom: 0;
+  margin-top: 0;
+  vertical-align: middle;
+  display: inline-block;
+  width: 110px;
+}
+
+.invitation-button-one {
+  font-family: Arial;
+  font-size: 15px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: rgb(0, 110, 255);
+  color: white;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.invitation-button-one:hover {
+  opacity: 0.9;
+}
+
+.invitation-button-one:active {
+  opacity: 0.8;
+}
+
+.card-two {
+  width: 175px;
+  height: auto;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.30);
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-right: 8px;
+  display: inline-block;
+  overflow: hidden;
+  padding-bottom: 12px;
+}
+
+.card-image-two {
+  width: 175px;
+  height: 175px;
+  object-fit: cover;
+  object-position: center;
+  margin-bottom: 0;
+}
+
+.creator-name-two {
+  font-family: Arial;
+  font-weight: bold;
+  margin-left: 5px;
+  margin-bottom: 4px;
+  margin-top: 0;
+}
+
+.natural-connections-two {
+  font-family: Arial;
+  font-size: 15px;
+  color: grey;
+  margin-left: 2px;
+  margin-bottom: 0;
+  margin-top: 0;
+  display: inline-block;
+  width: 110px;
+  vertical-align: middle;
+}
+
+.invitation-button-two {
+  font-family: Arial;
+  font-size: 15px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: rgb(0, 110, 255);
+  color: white;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.invitation-button-two:hover {
+  opacity: 0.9;
+}
+
+.invitation-button-two:active {
+  opacity: 0.8;
+}
+
+.card-three {
+  width: 175px;
+  height: auto;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.30);
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-right: 8px;
+  display: inline-block;
+  overflow: hidden;
+  padding-bottom: 12px;
+}
+
+.card-image-three {
+  width: 175px;
+  height: 175px;
+  object-fit: cover;
+  object-position: center;
+  margin-bottom: 0;
+}
+
+.creator-name-three {
+  font-family: Arial;
+  font-weight: bold;
+  margin-left: 5px;
+  margin-bottom: 4px;
+  margin-top: 0;
+}
+
+.natural-connections-three {
+  font-family: Arial;
+  font-size: 15px;
+  color: grey;
+  margin-left: 2px;
+  margin-bottom: 0;
+  margin-top: 0;
+  width: 110px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.invitation-button-three {
+  font-family: Arial;
+  font-size: 15px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: rgb(0, 110, 255);
+  color: white;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.invitation-button-three:hover {
+  opacity: 0.9;
+}
+
+.invitation-button-three:active {
+  opacity: 0.8;
+}
+
+.middle-space {
+  display: inline-block;
+  width: 175px;
+  margin-bottom: 6px;
+}
+
+.director {
+  width: 25px;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50px;
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+.middle-space-two {
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+.director-two {
+  width: 25px;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50px;
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+.middle-space-three {
+  display: inline-block;
+  width: 175px;
+  margin-bottom: 6px;
+}
+
+.director-three {
+  width: 25px;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50px;
+  margin-left: 5px;
+  vertical-align: middle;
+}

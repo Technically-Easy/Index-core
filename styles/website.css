@@ -1,0 +1,322 @@
+
+  .test-shadow{
+    color: black;
+  }
+  .test-shadow:hover{
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+  }
+
+  .retry-button{
+    background-color: black;
+    color: rgb(0, 156, 255);
+    border-width: 1px;
+    border-color: grey;
+    border-style: solid;
+    height: 34px;
+    width: 60px;
+    border-radius: 16px;
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .retry-button:hover{
+    background-color: rgb(108, 164, 248)
+  }
+  .retry-button:active{
+    opacity: 0.7;
+  }
+
+  .back-button{
+    padding-top: 8px;
+    padding-right: 6px;
+    padding-bottom: 8px;
+    padding-left: 6px;
+    margin-right: 10px;
+  }
+
+  .one-d{
+    padding-right: 8px;
+  }
+
+  .two-y{
+    margin-right: 8px;
+  }
+
+  .three-r{
+    margin-right: 8px;
+  }
+
+  .four-a{
+    margin-right: 8px;
+  }
+
+  .next-button{
+    padding-top: 8px;
+    padding-right: 6px;
+    padding-bottom: 8px;
+    padding-left: 6px;
+    margin-left: 10px;
+  }
+
+  .stretchy-button{
+    background-color: green;
+    border: none;
+    color: white;
+    padding-top: 8px;
+    padding-right: 15px;
+    padding-bottom: 8px;
+    padding-left: 15px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: padding-top 1s, 
+    padding-right 1s, 
+    padding-bottom 1s, 
+    padding-left 1s;
+  }
+  .stretchy-button:hover{
+    padding-top: 18px;
+    padding-right: 36px;
+    padding-bottom: 18px;
+    padding-left: 36px;
+  }
+  .shadow-one-button{
+    background-color: green;
+    color: white;
+    border: none;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.25);
+  }
+  
+  .shadow-one-button:active{
+    box-shadow: none;
+    margin-left: 5px;
+    margin-top: 5px;
+  }
+
+  .one-button{
+    background-color: green;
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    cursor: pointer;
+    transition: padding 0.5s;
+    margin-left: 8px;
+  }
+  .one-button:hover{
+    padding-left: 26px;
+    padding-right: 26px;
+  }
+
+  .two-button{
+    background-color: green;
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-left: 8px;
+    cursor: pointer;
+    transition: padding 0.5s;
+  }
+  .two-button:hover{
+    padding-right: 26px;
+    padding-left: 26px;
+  }
+
+  .three-button{
+    background-color: green;
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-left: 8px;
+    cursor: pointer;
+    transition: padding 0.5s;
+  }
+  .three-button:hover{
+    padding-right: 26px;
+    padding-left: 26px;
+  }
+
+  .font-one{
+    font-family: Tahoma;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  .font-two{
+    font-family: Arial;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  .font-two-again{
+    font-family: Arial;
+    font-style: italic;
+    font-size: 18px;
+    color: red;
+    margin-top: 0;
+  }
+  .font-three{
+    font-family: Verdana;
+    font-weight: bold;
+    margin-bottom: 4px;
+    font-size: 17px;
+  }
+  .level{
+    margin-top: 0;
+    color: grey;
+    font-size: 19px;
+    margin-bottom: 18px;
+  }
+  .point{
+    width: 330px;
+    font-size: 19px;
+    margin-top: 18px;
+  }
+  .get-started-button{
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 16px;
+    padding-left: 16px;
+    cursor: pointer;
+  }
+  .question{
+    font-family: Arial;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .apple-work{
+    font-family: Arial;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 18px;
+  }
+  .more-info{
+    color: blue;
+    text-align: center;
+    font-family: Arial;
+    margin-top: 0;
+  }
+  .new-paragraph{
+    color: rgb(236, 118, 8);
+    text-align: center;
+    font-family: Arial;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 18px;
+  }
+  .product-title{
+    font-family: Arial;
+    font-weight: bold;
+    font-size: 26px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .charged{
+    font-family: Arial;
+    font-weight: bold;
+    font-size: 42px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+  .price-tag{
+    font-family: Arial;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 16px;
+  }
+  .buy-button{
+    background-color: rgb(0, 110, 255);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 16px;
+    padding-left: 16px;
+    margin-left: 340px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .balance-one{
+    margin-bottom: 6px;
+  }
+  .number{
+    font-family: Arial;
+    font-size: 29px;
+    color: black;
+  }
+  .currency{
+    font-family: Arial;
+    font-size: 16px;
+    color: grey;
+    margin-left: 6px;
+  }
+  .balance-two{
+    font-family: Arial;
+    font-size: 15px;
+    color: green;
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+  .balance-three{
+    font-family: Arial;
+    font-size: 15px;
+    margin-top: 0;
+  }
+  .timeline{
+    color: grey;
+  }
+  .negatives{
+    color: red;
+  }
+  .coding-camp{
+    font-family: Arial;
+    font-size: 17px;
+    margin-bottom: 8px;
+  }
+  .coding-camp-grey{
+    font-size: 17px;
+    color: grey;
+  }
+  .discription-one{
+    font-family: Arial;
+    font-size: 17px;
+    width: 540px;
+    margin-top: 0;
+    margin-bottom: 18px;
+  }
+  .special-mix{
+    font-family: Arial;
+    font-size: 17px;
+    margin-top: 0;
+  }
+  .blue-at{
+    color: rgb(0, 145, 255);
+  }

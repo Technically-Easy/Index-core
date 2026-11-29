@@ -1,0 +1,98 @@
+
+  .blunk{
+    font-weight: bold;
+    font-size: 44px;
+    margin-left: 392px;
+    transition: hover 0.15s;
+    cursor: pointer;
+  }
+  .blunk:hover{
+    color: orange;
+  }
+  .blunk:active{
+    opacity: 0.8;
+  }
+
+  .time-paragraph{
+    font-weight: bold;
+    font-size: 28px;
+    margin-left: 620px;
+    cursor: pointer;
+  }
+  .time-paragraph:hover{
+    opacity: 0.8;
+  }
+  .time-paragraph:active{
+    opacity: 0.7;
+  }
+
+  .generic-paragraph{
+    font-weight: bold;
+    font-size: 28px;
+    margin-left: 620px;
+    cursor: pointer;
+  }
+  .generic-paragraph:hover{
+    opacity: 0.8;
+    color: white;
+  }
+  .generic-paragraph:active{
+    opacity: 0.7;
+  }
+
+  .dot{
+    font-weight: bold;
+    font-size: 30px;
+  }
+
+  .playlist-link{
+    margin-left: 568px;
+    color: orange;
+    font-weight: bold;
+  }
+
+  .link{
+    margin-left: 24px;
+    color: green;
+    font-weight: bold;
+  }
+
+  .birthday-button{
+    background-color: rgb(106, 120, 245);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    height: 36px;
+    width: 532px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.15s;
+    margin-left: 276px;
+  }
+  .birthday-button:hover{
+    opacity: 0.9;
+  }
+  .birthday-button:active{
+    opacity: 0.8;
+  }
+
+  .happy-button{
+    background-color: rgb(106, 120, 245);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    height: 36px;
+    width: 316px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.15s;
+    margin-left: 32px;
+  }
+  .happy-button:hover{
+    opacity: 0.9;
+  }
+  .happy-button:active{
+    opacity: 0.8;
+  }
