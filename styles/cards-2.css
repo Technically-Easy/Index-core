@@ -1,0 +1,83 @@
+.card-one {
+  width: 175px;
+  height: auto;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.30);
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-right: 8px;
+  margin: 0 auto;
+  overflow: hidden;
+  padding-bottom: 12px;
+}
+
+.card-image-one {
+  width: 175px;
+  height: 175px;
+  object-fit: cover;
+  object-position: center;
+  margin-bottom: 0;
+}
+
+.creator-name-one {
+  font-family: Arial;
+  font-weight: bold;
+  margin-left: 5px;
+  margin-bottom: 4px;
+  margin-top: 0;
+}
+
+.middle-space-one {
+  display: inline-block;
+  width: 175px;
+  margin-bottom: 6px;
+}
+
+.director-one {
+  width: 25px;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50px;
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+.natural-connections-one {
+  font-family: Arial;
+  font-size: 15px;
+  color: grey;
+  margin-left: 2px;
+  margin-bottom: 0;
+  margin-top: 0;
+  vertical-align: middle;
+  display: inline-block;
+  width: 110px;
+}
+
+.invitation-button-one {
+  font-family: Arial;
+  font-size: 15px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: rgb(0, 110, 255);
+  color: white;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.invitation-button-one:hover {
+  opacity: 0.9;
+}
+
+.invitation-button-one:active {
+  opacity: 0.8;
+}
+
+.middle-space-one {
+  display: inline-block;
+  width: 175px;
+  margin-bottom: 6px;
+}
